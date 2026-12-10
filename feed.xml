@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+<channel>
+  <title>The Measure — All Articles</title>
+  <link>https://substr8games.github.io/</link>
+  <description>All published articles, including editorials, satire, Breaking, Play, and Special Reports.</description>
+  <language>en-us</language>
+  <atom:link href="https://substr8games.github.io/feed.xml" rel="self" type="application/rss+xml" />
+  <lastBuildDate>Thu, 10 Dec 2026 10:11:50 GMT</lastBuildDate>
+  <item>
+    <title>Phi Labs, SUBSTR8, and Loveletter the game.</title>
+    <link>https://substr8games.github.io/read/phi-labs-substr8-and-loveletter-the-game/</link>
+    <guid isPermaLink="true">https://substr8games.github.io/read/phi-labs-substr8-and-loveletter-the-game/</guid>
+    <description>A year or so ago I started two companies and one project because I knew I wanted to make games and that was how it came together for me. We have quite a few of them and most of them are partial/experimental but are now coming together into one larger project. **Phi Labs Research** is the parent company of several other projects. SUBSTR8.Games is the game studio I&#39;ve been working on since I started **GIZMOD** in April or May. But at the heart of everything else we&#39;re working on is **LOVELETTER**, without which none of the other stuff would have been necessary.</description>
+    <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+    <category>play</category>
+    <media:content url="https://substr8games.github.io/images/articles/phi-labs-substr8-and-loveletter-the-game/loveletter-promotional-poster-2-414d62de-.png" medium="image" />
+  </item>
+</channel>
+</rss>
