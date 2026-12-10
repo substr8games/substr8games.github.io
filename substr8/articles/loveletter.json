@@ -1,0 +1,23 @@
+{
+  "schema": "phi-labs.article.v1",
+  "id": "loveletter",
+  "type": "article",
+  "title": "Loveletter",
+  "section": "substr8",
+  "sections": [
+    "substr8"
+  ],
+  "published": "2026-12-07",
+  "date": "2026-12-07",
+  "markdown": "![Loveletter promotional artwork](https://measure.philabsresearch.io/substr8/assets/promotional_poster.png)",
+  "images": [],
+  "attachments": [],
+  "interactiveMedia": [],
+  "blocks": [
+    {
+      "type": "image",
+      "alt": "Loveletter promotional artwork",
+      "src": "https://measure.philabsresearch.io/substr8/assets/promotional_poster.png"
+    }
+  ]
+}

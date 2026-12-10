@@ -1,0 +1,128 @@
+{
+  "schema": "phi-labs.article.v1",
+  "id": "phi-labs-substr8-and-loveletter-the-game",
+  "type": "article",
+  "title": "Phi Labs, SUBSTR8, and Loveletter the game.",
+  "profileId": "article",
+  "subtitle": "A short history of Phi Labs, SUBSTR8, and Loveletter the game.",
+  "doi": "",
+  "summary": "A year or so ago I started two companies and one project because I knew I wanted to make games and that was how it came together for me. We have quite a few of them and most of them are partial/experimental but are now coming together into one larger project. **Phi Labs Research** is the parent company of several other projects. SUBSTR8.Games is the game studio I've been working on since I started **GIZMOD** in April or May. But at the heart of everything else we're working on is **LOVELETTER**, without which none of the other stuff would have been necessary.",
+  "author": "SUBSTR8",
+  "date": "2026-12-10",
+  "published": "2026-12-10",
+  "section": "substr8",
+  "sections": [
+    "substr8"
+  ],
+  "tags": [
+    "loveletter",
+    "games",
+    "announcement"
+  ],
+  "showToc": true,
+  "classification": "explainer",
+  "markdown": "Hey nerds, I thought I would let you all know about my projects a little bit. A year or so ago I started two companies and one project because I knew I wanted to make games and that was how it came together for me. We have quite a few of them and most of them are partial/experimental but are now coming together into one larger project. **Phi Labs Research** is the parent company of several other projects. SUBSTR8.Games is the game studio I've been working on since I started **GIZMOD** in April or May. But at the heart of everything else we're working on is **LOVELETTER**, without which none of the other stuff would have been necessary.\n\n![loveletter dragon boudoir promo full](images/articles/phi-labs-substr8-and-loveletter-the-game/loveletter-dragon-boudoir-promo-full-8ed24110-.png)\n\nWhat's **Loveletter**? It's a late-90's RPG-inspired game that is not quite like any other RPGs. It is at once an action-rhythm game, a traversal and combat simulator using unique abilities, and takes place in an open world environment where landmarks are handmade and the open world in between is procedurally generated every time you visit. I did it this way because it's a good split between the tired open worlds we're all used to or fully procedural which can sometimes feel a little empty if you were looking for something a little more narrative and lore-driven. We're sitting on hundreds of pages of technical and lore documentation for this game at this point, and by the time we had specified everything I originally wanted to do with it we realized there was no game engine that would make it playable in the way that I wanted it to be. So we started figuring out how to build a game engine. That brings us to spring this year.\n\n![shadowbox promo logo](images/articles/phi-labs-substr8-and-loveletter-the-game/shadowbox-promo-logo-184c3e34-.png)\n\nMost of it will be applied to my game engine **SHADOWBOX**. Shadowbox is an all-in-one game development studio that covers everything from the modeling up to designing and authoring games. It's written in Rust, but is supported by our own custom language **NoXS**, and additionally has its own scripting language for authoring game logic. This was a massive undertaking involving thousands of hours of research and it currently is the focus of my work. We're just now getting animation and kinematics working and there will be a lot more to share with you all soon.\n\n![shadowbox teaser](images/articles/phi-labs-substr8-and-loveletter-the-game/shadowbox-teaser-e829ab5c-.png)\n\nOne side effect of all of our research for the game engine I've intersected with so many fields of research that I had to start outputting everything somewhere and came up with **THE MEASURE** which is now home to all of my output from my opinions on tech and current events to games to clothing I designed using the same **MOTIVE** rendering engine we're using for Loveletter. We're getting to the point where we want to talk about the game now that the renderer is nearing a complete/usable state. The graphics attached are early version renders but they illustrate the style that will be the signature look of SUBSTR8.Games.\n\n![loveletter promotional poster 2](images/articles/phi-labs-substr8-and-loveletter-the-game/loveletter-promotional-poster-2-414d62de-.png)\n\nAnyway, that's all, I hope that was interesting for you to read about. There's going to be an interactive demonstration of what the rendering engine is capable of and it's not what you would expect from a game engine. Hoping you all stick around and stay tuned for the next update.",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Hey nerds, I thought I would let you all know about my projects a little bit. A year or so ago I started two companies and one project because I knew I wanted to make games and that was how it came together for me. We have quite a few of them and most of them are partial/experimental but are now coming together into one larger project. Phi Labs Research is the parent company of several other projects. SUBSTR8.Games is the game studio I've been working on since I started GIZMOD in April or May. But at the heart of everything else we're working on is LOVELETTER, without which none of the other stuff would have been necessary."
+    },
+    {
+      "type": "image",
+      "alt": "loveletter dragon boudoir promo full",
+      "src": "images/articles/phi-labs-substr8-and-loveletter-the-game/loveletter-dragon-boudoir-promo-full-8ed24110-.png"
+    },
+    {
+      "type": "paragraph",
+      "text": "What's Loveletter? It's a late-90's RPG-inspired game that is not quite like any other RPGs. It is at once an action-rhythm game, a traversal and combat simulator using unique abilities, and takes place in an open world environment where landmarks are handmade and the open world in between is procedurally generated every time you visit. I did it this way because it's a good split between the tired open worlds we're all used to or fully procedural which can sometimes feel a little empty if you were looking for something a little more narrative and lore-driven. We're sitting on hundreds of pages of technical and lore documentation for this game at this point, and by the time we had specified everything I originally wanted to do with it we realized there was no game engine that would make it playable in the way that I wanted it to be. So we started figuring out how to build a game engine. That brings us to spring this year."
+    },
+    {
+      "type": "image",
+      "alt": "shadowbox promo logo",
+      "src": "images/articles/phi-labs-substr8-and-loveletter-the-game/shadowbox-promo-logo-184c3e34-.png"
+    },
+    {
+      "type": "paragraph",
+      "text": "Most of it will be applied to my game engine SHADOWBOX. Shadowbox is an all-in-one game development studio that covers everything from the modeling up to designing and authoring games. It's written in Rust, but is supported by our own custom language NoXS, and additionally has its own scripting language for authoring game logic. This was a massive undertaking involving thousands of hours of research and it currently is the focus of my work. We're just now getting animation and kinematics working and there will be a lot more to share with you all soon."
+    },
+    {
+      "type": "image",
+      "alt": "shadowbox teaser",
+      "src": "images/articles/phi-labs-substr8-and-loveletter-the-game/shadowbox-teaser-e829ab5c-.png"
+    },
+    {
+      "type": "paragraph",
+      "text": "One side effect of all of our research for the game engine I've intersected with so many fields of research that I had to start outputting everything somewhere and came up with THE MEASURE which is now home to all of my output from my opinions on tech and current events to games to clothing I designed using the same MOTIVE rendering engine we're using for Loveletter. We're getting to the point where we want to talk about the game now that the renderer is nearing a complete/usable state. The graphics attached are early version renders but they illustrate the style that will be the signature look of SUBSTR8.Games."
+    },
+    {
+      "type": "image",
+      "alt": "loveletter promotional poster 2",
+      "src": "images/articles/phi-labs-substr8-and-loveletter-the-game/loveletter-promotional-poster-2-414d62de-.png"
+    },
+    {
+      "type": "paragraph",
+      "text": "Anyway, that's all, I hope that was interesting for you to read about. There's going to be an interactive demonstration of what the rendering engine is capable of and it's not what you would expect from a game engine. Hoping you all stick around and stay tuned for the next update."
+    }
+  ],
+  "interactiveMedia": [
+    {
+      "id": "remote-1",
+      "type": "remote-instrument",
+      "placement": "top",
+      "presentation": "inline-expand",
+      "assets": {},
+      "options": {
+        "url": "https://api.philabsresearch.io/hexplay/",
+        "height": 640
+      },
+      "caption": "HEXPLAY"
+    }
+  ],
+  "forwardToCongress": false,
+  "readingMinutes": 3,
+  "heroImage": "images/articles/phi-labs-substr8-and-loveletter-the-game/loveletter-promotional-poster-2-414d62de-.png",
+  "images": [
+    {
+      "originalFilename": "loveletter-promotional-poster-2.png",
+      "filename": "loveletter-promotional-poster-2-414d62de-.png",
+      "path": "images/articles/phi-labs-substr8-and-loveletter-the-game/loveletter-promotional-poster-2-414d62de-.png"
+    },
+    {
+      "originalFilename": "loveletter-dragon-boudoir-promo-full.png",
+      "filename": "loveletter-dragon-boudoir-promo-full-8ed24110-.png",
+      "path": "images/articles/phi-labs-substr8-and-loveletter-the-game/loveletter-dragon-boudoir-promo-full-8ed24110-.png"
+    },
+    {
+      "originalFilename": "shadowbox-promo-logo.png",
+      "filename": "shadowbox-promo-logo-184c3e34-.png",
+      "path": "images/articles/phi-labs-substr8-and-loveletter-the-game/shadowbox-promo-logo-184c3e34-.png"
+    },
+    {
+      "originalFilename": "shadowbox-teaser.png",
+      "filename": "shadowbox-teaser-e829ab5c-.png",
+      "path": "images/articles/phi-labs-substr8-and-loveletter-the-game/shadowbox-teaser-e829ab5c-.png"
+    }
+  ],
+  "attachments": [],
+  "style": {
+    "background": "#e9e4d9",
+    "surface": "#f8f5ee",
+    "text": "#252729",
+    "muted": "#6c6d6f",
+    "accent": "#b5481d",
+    "border": "#d1c8b8",
+    "codeBackground": "#171a1d",
+    "codeText": "#f2f4f5",
+    "bodyFont": "editorial",
+    "headingFont": "system",
+    "codeFont": "mono",
+    "fontSize": 19,
+    "lineHeight": 1.72,
+    "titleSize": 68,
+    "width": 780,
+    "radius": 2,
+    "titleAlign": "left",
+    "customCss": ""
+  },
+  "updatedAt": "2026-12-10T10:11:33.446Z"
+}

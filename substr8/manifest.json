@@ -1,0 +1,54 @@
+{
+  "schema": "phi-labs.publication-manifest.v1",
+  "version": 1,
+  "updatedAt": "2026-12-10T10:11:49.675Z",
+  "items": [
+    {
+      "id": "phi-labs-substr8-and-loveletter-the-game",
+      "type": "article",
+      "title": "Phi Labs, SUBSTR8, and Loveletter the game.",
+      "subtitle": "A short history of Phi Labs, SUBSTR8, and Loveletter the game.",
+      "summary": "A year or so ago I started two companies and one project because I knew I wanted to make games and that was how it came together for me. We have quite a few of them and most of them are partial/experimental but are now coming together into one larger project. **Phi Labs Research** is the parent company of several other projects. SUBSTR8.Games is the game studio I've been working on since I started **GIZMOD** in April or May. But at the heart of everything else we're working on is **LOVELETTER**, without which none of the other stuff would have been necessary.",
+      "section": "substr8",
+      "sections": [
+        "substr8"
+      ],
+      "tags": [
+        "loveletter",
+        "games",
+        "announcement"
+      ],
+      "doi": "",
+      "author": "SUBSTR8",
+      "published": "2026-12-10",
+      "date": "2026-12-10",
+      "updatedAt": "2026-12-10T10:11:33.446Z",
+      "readingMinutes": 3,
+      "classification": "explainer",
+      "forwardToCongress": false,
+      "hasInteractiveMedia": true,
+      "content": "articles/phi-labs-substr8-and-loveletter-the-game.json",
+      "url": "#/substr8/phi-labs-substr8-and-loveletter-the-game",
+      "pdf": "",
+      "attachments": [],
+      "directory": {
+        "style": "thumbnail",
+        "image": "images/articles/phi-labs-substr8-and-loveletter-the-game/loveletter-promotional-poster-2-414d62de-.png"
+      }
+    },
+    {
+      "id": "loveletter",
+      "type": "article",
+      "title": "Loveletter",
+      "section": "substr8",
+      "sections": [
+        "substr8"
+      ],
+      "published": "2026-12-07",
+      "date": "2026-12-07",
+      "content": "articles/loveletter.json",
+      "url": "#/substr8/loveletter",
+      "hasInteractiveMedia": false
+    }
+  ]
+}
